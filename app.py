@@ -3,6 +3,8 @@ from routes.admin_routes import admin_bp
 from routes.user_routes import user_bp
 from database import init_db
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 # Configurations
